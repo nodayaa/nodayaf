@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: 'Bodoni Moda',sans-serif;
+    
+}
+
+.informacion{
+    display: flex;
+    background-color: black;
+    height: 80px;
+    color: #ffffff;
+    font-size: medium;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.semititulo{
+    display: flex;
+    width: 400px;
+    height: 60px;
+    align-items: center;
+    justify-content: center;
+}
+.info_general{
+   display: flex;
+   width: 650px;
+   height: 60px;
+   justify-content: space-around;
+   align-items: center;
+}
+.menu_principal{
+    background-image: url(imagen_inicio.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 90vh;
+    width: 100%;
+}
+
+.encabezado_principal{  
+    display: flex;
+    width: auto;
+}
+
+.clasificacion{
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    font-weight: 800;
+    font-size: large;
+}
+
+.titulo {
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titulo h1 {
+    font-size: 75px;
+}
+
+.barra_busqueda{
+    display: flex;
+    flex: 1;
+    align-items: center;
+}
+
+.frase_principal{
+    display: flex;
+    margin-left: 11%;
+    font-weight: 700;
+    font-size: xx-large;
+    margin-top: 2%;
+}
