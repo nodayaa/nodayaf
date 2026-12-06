@@ -8,8 +8,8 @@
 
 
 body{
-     font-family: 'Bodoni Moda',sans-serif;
-     background-color: rgb(255, 254, 252);
+    font-family: 'Bodoni Moda',sans-serif;
+    background-color: rgb(255, 254, 252);
 }
 
 .informacion{
@@ -20,7 +20,6 @@ body{
     font-size: medium;
     justify-content: space-between;
     align-items: center;
-    
 }
 
 .semititulo{
@@ -37,3 +36,35 @@ body{
    justify-content: space-around;
    align-items: center;
 }
+
+.encabezado_principal{  
+    display: flex;
+    width: auto;
+}
+
+.clasificacion{
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    font-weight: 800;
+}
+
+.titulo {
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titulo h1 {
+    font-size: 60px;
+}
+.barra_busqueda{
+    display: flex;
+    flex: 1;
+    align-items: center;
+}
+
