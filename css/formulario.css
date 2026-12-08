@@ -26,12 +26,8 @@ body::before {
 
 .titulo_header {
     font-family: "DejaVu Sans Mono";
-    color: white;
+    color: peru;
     font-size: 50px;
-}
-
-.nodaya {
-    text-decoration: none;
 }
 
 .lista_menu {
@@ -44,40 +40,42 @@ body::before {
     font-size: 20px;
 }
 
+.nodaya {
+    text-decoration: none;
+}
+
+.publicar {
+    text-decoration: none;
+    color: black;
+}
+
 .search {
     background-color: rgba(255, 255, 255, 0.333);
     border-radius: 10px;
 }
 
-.detalle {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 100px;
+.grid_listado {
+    display: grid;
+    grid-template-columns: 1fr;
+    list-style: none;
+    padding: 50px;
+    gap: 40px;
+    font-size: 20px;
+    color: white;
 }
 
-.tarjeta_top {
+.rellenar {
     display: flex;
-    justify-content: center;
+    border: double mediumvioletred;
+    border-radius: 5px;
 }
 
-.tarjeta_bottom {
+.campo {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
-    padding: 30px;
-    align-items: center;
-    color: white;
-    font-size: 25px;
-    gap: 90px
+    gap: 40px;
+    align-items: flex-end;
 }
-
-.datos {
-    list-style: none;
-    font-size: 25px;
-}
-
 
 .footer {
     display: flex;
@@ -86,5 +84,9 @@ body::before {
     flex-direction: row;
     color: white;
     font-size: 15px;
-    padding: 60px;
+    padding: 250px;
+}
+
+.palabra {
+    width: 5%;
 }
