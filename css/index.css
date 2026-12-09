@@ -16,12 +16,14 @@ body::before {
 
 .header {
     display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .menu {
     display: flex;
     flex-direction: row;
-    padding-left: 500px;
+    gap: 5rem;
 }
 
 .titulo_header {
@@ -89,4 +91,23 @@ body::before {
     color: white;
     font-size: 15px;
     padding: 30px;
+}
+
+/* VERSION MOVIL */
+@media (max-width: 500px) {
+    .grid_tarjetas {
+        display: flex;
+        flex-direction: column;
+    }
+    .menu {
+        flex-direction: column;
+    }
+    .lista_menu {
+        flex-direction: column;
+        padding-bottom: 40px;
+    }
+    .header {
+        align-items: center;
+        justify-content: center;
+    }
 }
